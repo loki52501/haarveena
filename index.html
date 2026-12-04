@@ -1290,6 +1290,23 @@ html{scrollbar-color:#B7C2D6 var(--paper)}
 .mark-small .ms{display:flex;flex-direction:column;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted,#6B7385)}
 .mark-small .ms-tile{width:96px;height:96px;border-radius:22px;box-shadow:0 12px 24px -14px rgba(46,91,255,.6)}
 .mark-small .ms-tile.sm{width:32px;height:32px;border-radius:8px}
+/* Haarveena Phone page */
+.ph-pill{display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1.2rem;padding:.45rem .95rem;border-radius:999px;background:rgba(255,255,255,.8);border:1px solid var(--line-2);color:var(--ink);font-size:.86rem;font-weight:700;text-decoration:none;box-shadow:var(--sh-sm)}
+.ph-pill b{color:#fff;background:var(--grad-btn);border-radius:999px;padding:.12rem .55rem;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.ph-pill svg.i{width:16px;height:16px}
+.ph-ctas{justify-content:center;margin-top:1.8rem}
+.ph-timeline{list-style:none;margin:0 auto;padding:0;max-width:880px}
+.ph-timeline li{display:flex;gap:1.6rem;padding:1.1rem 0;border-top:1px solid var(--line-2)}
+.ph-timeline li b{min-width:4.5rem;font-size:1.1rem;color:var(--terra)}
+.ph-timeline li span{color:var(--ink-2);line-height:1.6}
+.ph-timeline li.last span{color:var(--ink);font-weight:700}
+.ph-price{font-size:2.6rem;font-weight:800;color:var(--ink);margin:.2rem 0 .6rem;line-height:1.1}
+.ph-price small{font-size:1rem;font-weight:600;color:var(--ink-2)}
+.ph-limits{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.7rem}
+.ph-limits li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2)}
+.ph-limits svg.i{width:18px;height:18px;flex:none;margin-top:.2rem;color:var(--terra)}
+#phErr:empty{display:none}
+#phErr{color:var(--red-ink)}
 </style>
 </head>
 <body>
@@ -1305,6 +1322,7 @@ html{scrollbar-color:#B7C2D6 var(--paper)}
       <span>Haarveena</span>
     </a>
     <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#/phone" data-route="phone">Phone</a>
       <a href="#/platform" data-route="platform">Platform</a>
       <a href="#/how" data-route="how">How it works</a>
       <a href="#/use-cases" data-route="use-cases">Use cases</a>
@@ -1331,6 +1349,7 @@ html{scrollbar-color:#B7C2D6 var(--paper)}
     <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
     <div class="container hero-grid">
       <div class="hero-copy">
+        <a class="ph-pill" href="#/phone"><b>New</b> Haarveena Phone is live in preview: get it done with one call <i data-ic="arrow"></i></a><br>
         <span class="eyebrow">AI security + agentic automation</span>
         <h1>Your business on autopilot. <span class="grad-text">You, still in the pilot's seat.</span></h1>
         <p class="hero-lead">Haarveena is a software factory for operations. Our agentic browser and Control Center automate the repetitive work on every computer in your company, while role-based facades, Scope Guard and a human in the loop make sure no agent ever does something you didn't intend.</p>
@@ -2356,6 +2375,126 @@ html{scrollbar-color:#B7C2D6 var(--paper)}
   </section>
 </section>
 
+<!-- =================== HAARVEENA PHONE (first live product) =================== -->
+<section class="page" data-page="phone" aria-label="Haarveena Phone">
+  <header class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Haarveena Phone · Live preview</span>
+      <h1>Get it done with <span class="grad-text">one phone call.</span></h1>
+      <p class="lead">Call or text Haarveena with what you need. It searches the web, works through sites in its own browser, and calls you back with the answer. It's our first live product, built on the same safety-first agent engine as the platform.</p>
+      <div class="hero-ctas ph-ctas">
+        <a class="btn btn-primary" href="#/phone/ph-early">Join early access <i data-ic="arrow"></i></a>
+        <a class="btn btn-ghost" href="#/phone/ph-run"><i data-ic="play"></i> See a real run</a>
+      </div>
+      <nav class="subnav" aria-label="Haarveena Phone sections"><a href="#/phone/ph-why">Why a phone call</a><a href="#/phone/ph-how">How it works</a><a href="#/phone/ph-run">A real run</a><a href="#/phone/ph-safe">Safety</a><a href="#/phone/ph-price">Pricing</a><a href="#/phone/ph-early">Early access</a></nav>
+    </div>
+  </header>
+
+  <section class="section tight" id="ph-why">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why a phone call</span>
+        <h2>The web isn't always within reach.</h2>
+      </div>
+      <div class="g3">
+        <article class="card spot reveal"><div class="ico"><i data-ic="globe"></i></div><span class="kicker">2 billion people offline</span><h3>The internet isn't everywhere</h3><p>ITU's Facts and Figures 2026 counts 2 billion people still offline, and rural areas trail cities by almost 20 points.</p></article>
+        <article class="card spot reveal d1"><div class="ico"><i data-ic="phone"></i></div><span class="kicker">Dead battery, busy hands</span><h3>Your phone isn't always there</h3><p>You can borrow a phone, but not your apps and logins. Driving or cooking, there's no time to tap through ten pages.</p></article>
+        <article class="card spot reveal d2"><div class="ico"><i data-ic="clock"></i></div><span class="kicker">Hold queues and callbacks</span><h3>Some things only happen on a call</h3><p>So people wait: for a signal, a charger, a callback. Haarveena does the work while you get on with your day.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="ph-how">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>Three steps, one call.</h2>
+      </div>
+      <div class="g3 values">
+        <div class="card spot reveal"><span class="vnum">01</span><h3>Call or text</h3><p>By phone, Telegram or the web panel. Say what you need in your own words, from any phone.</p></div>
+        <div class="card spot reveal d1"><span class="vnum">02</span><h3>Haarveena works</h3><p>It searches first, opens sites in its own browser, and splits big jobs across helper agents working at the same time.</p></div>
+        <div class="card spot reveal d2"><span class="vnum">03</span><h3>It calls you back</h3><p>With a short answer and the evidence behind it. A follow-up like "what about Kabuki?" keeps the context.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ph-run">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">A real run</span>
+        <h2>"Find back-row seats for Avengers: Doomsday near SF or Berkeley."</h2>
+        <p class="lead">A broad question like this now finishes in about 2.5 to 3.3 minutes on the current build. The same question failed after 415 seconds a few days earlier.</p>
+      </div>
+      <ol class="ph-timeline reveal">
+        <li><b>0:00</b><span>You ask by phone. It writes down what "done" means: theater, showtime, format, free back-row seats.</span></li>
+        <li><b>0:25</b><span>It searches the web, lists the theaters showing the film and tells you how many it found.</span></li>
+        <li><b>0:30</b><span>Helper agents open several theaters' seat maps at the same time, each in its own browser.</span></li>
+        <li class="last"><b>~3:00</b><span>It calls you back with its pick, and the pages it checked to get there.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section tint" id="ph-safe">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Safety</span>
+        <h2>Nothing that costs money happens without you.</h2>
+        <p class="lead">The same rule as the rest of Haarveena: the model proposes, policy decides, you approve.</p>
+      </div>
+      <div class="g2 ph-safe">
+        <div class="card spot reveal"><div class="ico"><i data-ic="key"></i></div><h3>Payments wait for you</h3><p>Any payment pauses until you approve with your passcode and an authenticator code.</p></div>
+        <div class="card spot reveal d1"><div class="ico"><i data-ic="lock"></i></div><h3>Your passwords stay yours</h3><p>Logins and robot checks open on a one-time secure page for you. The AI never sees what you type.</p></div>
+        <div class="card spot reveal"><div class="ico"><i data-ic="eye"></i></div><h3>Helpers only look</h3><p>Helper agents can read pages. They can't buy, book or submit anything.</p></div>
+        <div class="card spot reveal d1"><div class="ico"><i data-ic="list"></i></div><h3>Every step on record</h3><p>Each decision and click is stored, so you can see exactly what happened and why.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ph-price">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Planned pricing</span>
+        <h2>Pay monthly, or only when you use it.</h2>
+      </div>
+      <div class="g2 ph-plans">
+        <div class="card spot reveal"><span class="kicker">Personal plan</span><p class="ph-price">$20<small> / month</small></p><p>500 tasks a month, callbacks included. That's 4 cents a task.</p></div>
+        <div class="card spot reveal d1"><span class="kicker">Pay per task</span><p class="ph-price">$0.08<small> / task</small></p><p>No subscription. For people who only need it now and then.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="ph-early">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">Early access</span>
+        <h2>Be one of the first to call it.</h2>
+        <p class="lead">Haarveena Phone runs today as a single-user preview. We're opening it to a small group first. Tell us what you'd ask it to do, and we'll get you set up.</p>
+        <ul class="ph-limits">
+          <li><i data-ic="check"></i>Look-ups across sites: showtimes, seats, events, opening hours</li>
+          <li><i data-ic="check"></i>Answers by callback, Telegram or the web panel</li>
+          <li><i data-ic="alert"></i>Some sites block new browsers; then it hands the page to you</li>
+        </ul>
+      </div>
+      <div class="reveal d1">
+        <form class="card form" id="phForm" novalidate>
+          <div class="fld"><label for="phName">Name</label><input id="phName" name="name" autocomplete="name" required></div>
+          <div class="fld"><label for="phEmail">Email</label><input id="phEmail" name="email" type="email" autocomplete="email" required></div>
+          <div class="fld full"><label for="phChannel">How would you reach it?</label><select id="phChannel" name="channel"><option>Phone call</option><option>Telegram</option><option>Web panel</option></select></div>
+          <div class="fld full"><label for="phMsg">What would you ask it to do first?</label><textarea id="phMsg" name="message" rows="4" placeholder="e.g. Find two seats for a movie tonight near Berkeley, and call me back."></textarea></div>
+          <button class="btn btn-primary full" type="submit">Request early access <i data-ic="send"></i></button>
+          <p class="fine full" id="phErr" role="alert"></p>
+        </form>
+        <div class="card form-ok" id="phOk" hidden>
+          <i data-ic="check"></i>
+          <h3>Thanks, <span id="phOkName">friend</span>.</h3>
+          <p class="lead">Your email app should open with your request ready to send to hello@haarveena.com. If it didn't, write to us directly and we'll get back to you.</p>
+          <button class="btn btn-ghost" id="phAgain" type="button">Send another request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
 </main>
 
 <section class="cta-band" aria-label="Get started">
@@ -2376,7 +2515,7 @@ html{scrollbar-color:#B7C2D6 var(--paper)}
         <p>Secure AI agents that run your operations, with a human in the loop on every decision that matters.</p>
         <a class="mail" href="mailto:hello@haarveena.com">hello@haarveena.com</a>
       </div>
-      <div><h5>Platform</h5><a href="#/platform/browser">Agentic Browser</a><a href="#/platform/control-center">Control Center</a><a href="#/platform/scope-guard">Scope Guard</a><a href="#/platform/facades">Facades</a><a href="#/platform/factory">Software Factory</a><a href="#/platform/alliances">Data Alliances</a></div>
+      <div><h5>Platform</h5><a href="#/phone">Haarveena Phone</a><a href="#/platform/browser">Agentic Browser</a><a href="#/platform/control-center">Control Center</a><a href="#/platform/scope-guard">Scope Guard</a><a href="#/platform/facades">Facades</a><a href="#/platform/factory">Software Factory</a><a href="#/platform/alliances">Data Alliances</a></div>
       <div><h5>Use cases</h5><a href="#/use-cases/grocery">Grocery stores</a><a href="#/use-cases/cinema">Cinema theatres</a><a href="#/use-cases/logistics">Logistics and 3PL</a><a href="#/use-cases/backoffice">Back office</a></div>
       <div><h5>Security</h5><a href="#/security/shield">Threat Shield</a><a href="#/security/services">AI red teaming</a><a href="#/security/research">Research</a><a href="#/security/trust">Trust practices</a></div>
       <div><h5>Company</h5><a href="#/company">About</a><a href="#/company/careers">Careers</a><a href="#/plans">Plans</a><a href="#/how">How it works</a></div>
@@ -2751,7 +2890,7 @@ const FAQ = [
 
 /* ---------- command palette ---------- */
 const CMD = [
-  ['Home', '#/home', 'Page'], ['Platform', '#/platform', 'Page'], ['How it works', '#/how', 'Page'], ['Use cases', '#/use-cases', 'Page'],
+  ['Home', '#/home', 'Page'], ['Haarveena Phone', '#/phone', 'Product'], ['Phone early access', '#/phone/ph-early', 'Action'], ['Platform', '#/platform', 'Page'], ['How it works', '#/how', 'Page'], ['Use cases', '#/use-cases', 'Page'],
   ['Security', '#/security', 'Page'], ['Plans', '#/plans', 'Page'], ['Company', '#/company', 'Page'], ['FAQ', '#/faq', 'Page'], ['Support', '#/support', 'Page'],
   ['Autonomy Dial', '#/home/try', 'Demo'], ['Facade Explorer', '#/home/facade', 'Demo'], ['Agentic Browser', '#/platform/browser', 'Demo'],
   ['Control Center fleet', '#/platform/control-center', 'Demo'], ['Scope Guard approval queue', '#/platform/scope-guard', 'Demo'],
@@ -2769,8 +2908,8 @@ const MARQ2 = ['Grocery & retail', 'Cinemas', 'Logistics & 3PL', 'Warehouses', '
 /* =========================================================
    Router + global UI
    ========================================================= */
-const ROUTES = ['home', 'platform', 'how', 'use-cases', 'security', 'plans', 'company', 'faq', 'support'];
-const TITLES = { home: 'Haarveena · Secure AI agents that run your business', platform: 'Platform · Haarveena', how: 'How it works · Haarveena', 'use-cases': 'Use cases · Haarveena', security: 'AI security · Haarveena', plans: 'Plans · Haarveena', company: 'Company · Haarveena', faq: 'FAQ · Haarveena', support: 'Support · Haarveena' };
+const ROUTES = ['home', 'phone', 'platform', 'how', 'use-cases', 'security', 'plans', 'company', 'faq', 'support'];
+const TITLES = { home: 'Haarveena · Secure AI agents that run your business', phone: 'Haarveena Phone · Get it done with one call', platform: 'Platform · Haarveena', how: 'How it works · Haarveena', 'use-cases': 'Use cases · Haarveena', security: 'AI security · Haarveena', plans: 'Plans · Haarveena', company: 'Company · Haarveena', faq: 'FAQ · Haarveena', support: 'Support · Haarveena' };
 const pageHooks = {};
 function parseHash() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
@@ -3822,6 +3961,28 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
     t.style.setProperty('--mx', (e.clientX - r.left) + 'px');
     t.style.setProperty('--my', (e.clientY - r.top) + 'px');
   });
+})();
+</script>
+<script>
+(function () {
+  var form = document.getElementById('phForm'), ok = document.getElementById('phOk'), err = document.getElementById('phErr');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('phName'), email = document.getElementById('phEmail');
+    var vName = name.value.trim().length > 1, vEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+    name.classList.toggle('err', !vName); email.classList.toggle('err', !vEmail);
+    if (!vName || !vEmail) { err.textContent = 'Please add your name and a valid email.'; return; }
+    err.textContent = '';
+    var channel = document.getElementById('phChannel').value, msg = document.getElementById('phMsg').value.trim();
+    var subject = '[Haarveena Phone early access] ' + name.value.trim();
+    var text = 'Name: ' + name.value.trim() + '\nEmail: ' + email.value.trim() + '\nWould reach it by: ' + channel + '\n\nFirst thing I would ask it to do:\n' + msg;
+    // Swap this mailto hand-off for a POST to a signup backend when one exists.
+    window.location.href = 'mailto:hello@haarveena.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+    document.getElementById('phOkName').textContent = name.value.trim().split(' ')[0];
+    form.hidden = true; ok.hidden = false;
+  });
+  document.getElementById('phAgain').addEventListener('click', function () { form.reset(); form.hidden = false; ok.hidden = true; });
 })();
 </script>
 </body>
