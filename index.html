@@ -43,7 +43,7 @@ header .wrap{display:flex;align-items:center;gap:16px}
 header .btn{margin-left:auto}
 
 main{flex:1}
-.hero{padding:clamp(48px,9vh,110px) 0 clamp(40px,7vh,80px)}
+.hero{padding:clamp(48px,9vh,110px) 0 clamp(36px,6vh,64px)}
 h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,7.4vw,5.6rem);line-height:1;letter-spacing:-.03em;max-width:13ch}
 .hero p{margin:1.5rem 0 2rem;max-width:40rem;font-size:1.22rem;line-height:1.6;color:var(--ink-2)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;padding:0;list-style:none;border-top:1.5px solid var(--ink)}
@@ -52,6 +52,14 @@ h1{margin:0;font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,7.4v
 .steps b{display:block;font-family:var(--serif);font-weight:500;font-size:1.45rem;letter-spacing:-.015em;line-height:1.2;margin-bottom:.35rem}
 .steps span{color:var(--ink-2);font-size:1rem}
 
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 48px;padding:clamp(26px,4.5vh,44px) 0;border-top:1.5px solid var(--ink)}
+.row h2{font-size:clamp(1.6rem,3vw,2.15rem);margin:0}
+.row p{margin:0 0 .9rem;max-width:62ch}
+.row p:last-child,.row ol:last-child,.row ul:last-child{margin-bottom:0}
+.row ol,.row ul{margin:0 0 .9rem;padding-left:1.25rem;max-width:62ch}
+.row li{margin-bottom:.5rem;padding-left:.25rem}
+.row li::marker{color:var(--cobalt-deep);font-weight:600}
+.row .note{color:var(--ink-2);font-size:.95rem}
 .contact{padding:clamp(40px,7vh,80px) 0 clamp(150px,30vh,280px)}
 h2{margin:0 0 .4rem;font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.05;letter-spacing:-.025em}
 .contact>.wrap>p{margin:0 0 1.8rem;color:var(--ink-2);font-size:1.1rem}
@@ -60,13 +68,11 @@ h2{margin:0 0 .4rem;font-family:var(--serif);font-weight:500;font-size:clamp(2re
 .person h3{margin:0;font-family:var(--serif);font-weight:500;font-size:1.75rem;letter-spacing:-.02em;line-height:1.15}
 .person .role{display:block;margin:.15rem 0 .9rem;color:var(--cobalt-deep);font-weight:600;font-size:.98rem}
 .person .mail{display:block;font-size:1.06rem;font-weight:500;overflow-wrap:anywhere;margin-bottom:1.1rem}
-.person .row{display:flex;flex-wrap:wrap;gap:10px}
+.person .acts{display:flex;flex-wrap:wrap;gap:10px}
 footer{padding:20px 0 26px;color:var(--ink-2);font-size:.95rem}
 @media (max-width:720px){
   body{font-size:16.5px}
-  .steps{grid-template-columns:1fr}
-  .steps li,.steps li+li{padding:1rem 0;border-left:0}
-  .steps li+li{border-top:1px solid var(--line)}
+  .row{grid-template-columns:1fr}
   .people{grid-template-columns:1fr}
   .hero p{font-size:1.1rem}
 }
@@ -90,11 +96,61 @@ footer{padding:20px 0 26px;color:var(--ink-2);font-size:.95rem}
     <div class="wrap">
       <h1>We automate business processes.</h1>
       <p>Haarveena builds AI agents that take on your operations workload, not only the repetitive parts. When orders arrive through email, apps and other channels, our agents bring them into one place and carry the work through. A person approves the decisions that matter.</p>
-      <ul class="steps">
-        <li><b>Map the process</b><span>We sit with your team and write down how the work arrives and how it gets done today.</span></li>
-        <li><b>Automate it</b><span>Agents gather the work from every source and carry it through in the software you already use.</span></li>
-        <li><b>You stay in charge</b><span>Anything involving money or customers waits for your approval.</span></li>
-      </ul>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap">
+      <div class="row">
+        <h2>The problem</h2>
+        <div>
+          <p>In most businesses the work does not arrive in one place. One order comes by email, another through an app, a third by phone or in a message, and someone on your team retypes each of them into the system that runs the business.</p>
+          <p>The same happens with invoices, supplier updates, stock counts and schedules. The retyping, checking and chasing is the workload we take on.</p>
+        </div>
+      </div>
+      <div class="row">
+        <h2>An example</h2>
+        <div>
+          <p>A shop takes orders four ways: email, an ordering app, phone calls and a spreadsheet from a regular customer.</p>
+          <ol>
+            <li>An agent reads every order, wherever it came from, and turns it into the same clean record.</li>
+            <li>It checks stock and price, and flags anything that does not add up.</li>
+            <li>It enters the order in the system you already use and sends the confirmation.</li>
+            <li>Anything unusual, such as a discount beyond your limit, stops and waits for you.</li>
+          </ol>
+          <p class="note">An illustration of the kind of work, not a customer story.</p>
+        </div>
+      </div>
+      <div class="row">
+        <h2>How we work</h2>
+        <div>
+          <ol>
+            <li><b>Map.</b> We sit with the people who do the work and write down how it arrives, who handles it, in which apps, and where money or customer trust is at stake.</li>
+            <li><b>Build.</b> Each process becomes an agent with a scope written in plain English: what it may do, and what it may never do.</li>
+            <li><b>Shadow.</b> The agent proposes while your team keeps working as usual. We compare its calls with theirs and review every difference with you.</li>
+            <li><b>Go live.</b> The agent starts doing the work under supervision, at the level of independence you choose.</li>
+          </ol>
+          <p>A first project takes about 30 days, from the first conversation to supervised use.</p>
+        </div>
+      </div>
+      <div class="row">
+        <h2>You stay in control</h2>
+        <div>
+          <ul>
+            <li>Each agent sees only the data and tools its job needs.</li>
+            <li>Its limits are enforced by code, not left to the AI's own judgement.</li>
+            <li>Decisions about money, access or anything a customer sees wait for a person, with the reason attached.</li>
+            <li>Every action is logged with a plain-English reason, and reversible ones can be undone.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row">
+        <h2>Where it fits</h2>
+        <div>
+          <p>Businesses where operations are the business: grocery and retail, cinemas, logistics and busy back offices.</p>
+          <p>If a person can do the task on a computer, an agent can learn it. That covers email, spreadsheets, web apps, point-of-sale and accounting systems, and supplier portals.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -107,13 +163,13 @@ footer{padding:20px 0 26px;color:var(--ink-2);font-size:.95rem}
           <h3>Lokesh L K S</h3>
           <span class="role">Founder</span>
           <a class="mail" href="mailto:lks.lokesh@haarveena.com">lks.lokesh@haarveena.com</a>
-          <div class="row"><a class="btn pri" href="mailto:lks.lokesh@haarveena.com">Email Lokesh</a><button class="btn sec" type="button" data-copy="lks.lokesh@haarveena.com">Copy address</button></div>
+          <div class="acts"><a class="btn pri" href="mailto:lks.lokesh@haarveena.com">Email Lokesh</a><button class="btn sec" type="button" data-copy="lks.lokesh@haarveena.com">Copy address</button></div>
         </article>
         <article class="person">
           <h3>Prajit Rahul S</h3>
           <span class="role">Co-founder</span>
           <a class="mail" href="mailto:prajit.rahul.s@haarveena.com">prajit.rahul.s@haarveena.com</a>
-          <div class="row"><a class="btn pri" href="mailto:prajit.rahul.s@haarveena.com">Email Prajit</a><button class="btn sec" type="button" data-copy="prajit.rahul.s@haarveena.com">Copy address</button></div>
+          <div class="acts"><a class="btn pri" href="mailto:prajit.rahul.s@haarveena.com">Email Prajit</a><button class="btn sec" type="button" data-copy="prajit.rahul.s@haarveena.com">Copy address</button></div>
         </article>
       </div>
     </div>
